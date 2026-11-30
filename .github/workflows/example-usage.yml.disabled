@@ -1,0 +1,14 @@
+# Copy to .github/workflows/pr-review.yml in the repo that should use the Action.
+name: PR review assistant
+on: pull_request
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  assist:
+    runs-on: ubuntu-latest
+    steps:
+      # No checkout on purpose: the Action reads the diff through the API.
+      - uses: muxima127-arch/pr-review-assistant@v0   # example reference, not published
+        with:
+          github_token: ${{ github.token }}
