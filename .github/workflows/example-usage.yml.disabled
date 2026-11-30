@@ -9,6 +9,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # No checkout on purpose: the Action reads the diff through the API.
-      - uses: muxima127-arch/pr-review-assistant@v0   # example reference, not published
+      - uses: OWNER/pr-review-assistant@REF   # placeholder: replace with the real repo and ref
         with:
           github_token: ${{ github.token }}
